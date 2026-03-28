@@ -1,0 +1,23 @@
+{
+  "project_name": "RPA",
+  "base_url": "https://example.com/",
+  "browser": {
+    "engine": "chromium",
+    "headless": true,
+    "slow_mo_ms": 0,
+    "launch_timeout_ms": 30000,
+    "default_timeout_ms": 30000,
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "execution": {
+    "enabled_rpas": [
+      "rpa_sample"
+    ]
+  },
+  "integrations": {
+    "telegram_enabled": false
+  }
+}
